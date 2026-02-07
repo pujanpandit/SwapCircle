@@ -1,0 +1,29 @@
+.full-height-message {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  flex-direction: column;
+  background-color: #f3f4f6;
+}
+
+.message-text {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #374151;
+  text-align: center;
+}
+
+.loader {
+  border: 4px solid #e5e7eb;
+  border-top: 4px solid #3b82f6;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
